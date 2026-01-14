@@ -1,0 +1,8 @@
+{
+  "name": "Noor - Your Comprehensive Islamic Companion",
+  "description": "A holistic Islamic application providing prayer times, Qibla direction, the Holy Quran with Tafsir, AI Scholar, and lifestyle tools, all within a serene and respectful UI.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
